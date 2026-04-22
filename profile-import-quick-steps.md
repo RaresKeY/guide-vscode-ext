@@ -21,7 +21,7 @@
 2. Run `Profiles: Show Contents`.
 3. Confirm the active profile is `ZentR-Pro`.
 4. Run `Extensions: Show Installed Extensions`.
-5. Confirm `Prettier` and `ESLint` are installed.
+5. Confirm `Python`, `Prettier`, `ESLint`, and `Live Share` are installed.
 
 ## Test Formatting
 

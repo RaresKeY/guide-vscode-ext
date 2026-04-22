@@ -24,27 +24,28 @@ code --profile "ZentR-Pro" --install-extension dbaeumer.vscode-eslint
 
 - [ ] `eamodio.gitlens` - GitLens
 - [ ] `GitHub.vscode-pull-request-github` - GitHub Pull Requests and Issues
+- [ ] `ms-python.python` - Python, suport oficial Microsoft pentru Python
 - [ ] `christian-kohler.path-intellisense` - Path Intellisense
 - [ ] `formulahendry.auto-rename-tag` - Auto Rename Tag
 - [ ] `PKief.material-icon-theme` - Material Icon Theme
 - [ ] `rangav.vscode-thunder-client` - Thunder Client
-- [ ] `MS-vsliveshare.vsliveshare-pack` - Live Share
+- [ ] `ms-vsliveshare.vsliveshare` - Live Share
 
 Comandă rapidă:
 
 ```bash
 code --profile "ZentR-Pro" --install-extension eamodio.gitlens
 code --profile "ZentR-Pro" --install-extension GitHub.vscode-pull-request-github
+code --profile "ZentR-Pro" --install-extension ms-python.python
 code --profile "ZentR-Pro" --install-extension christian-kohler.path-intellisense
 code --profile "ZentR-Pro" --install-extension formulahendry.auto-rename-tag
 code --profile "ZentR-Pro" --install-extension PKief.material-icon-theme
 code --profile "ZentR-Pro" --install-extension rangav.vscode-thunder-client
-code --profile "ZentR-Pro" --install-extension MS-vsliveshare.vsliveshare-pack
+code --profile "ZentR-Pro" --install-extension ms-vsliveshare.vsliveshare
 ```
 
 ## 3. Opțional, în funcție de proiect
 
-- [ ] `ms-python.python` - doar dacă lucrezi și în Python
 - [ ] `ms-python.vscode-pylance` - completări și type checking pentru Python
 - [ ] `ms-toolsai.jupyter` - doar dacă folosești notebookuri
 - [ ] `ms-vscode-remote.remote-ssh` - doar dacă lucrezi pe servere remote prin SSH
@@ -70,6 +71,7 @@ code --profile "ZentR-Pro" --list-extensions
 Trebuie să vezi cel puțin:
 
 - [ ] `github.copilot-chat`
+- [ ] `ms-python.python`
 - [ ] `esbenp.prettier-vscode`
 - [ ] `dbaeumer.vscode-eslint`
 
@@ -81,7 +83,7 @@ Pentru setupul recomandat complet, trebuie să vezi și:
 - [ ] `formulahendry.auto-rename-tag`
 - [ ] `PKief.material-icon-theme`
 - [ ] `rangav.vscode-thunder-client`
-- [ ] `MS-vsliveshare.vsliveshare-pack`
+- [ ] `ms-vsliveshare.vsliveshare`
 
 ## 6. Test final
 

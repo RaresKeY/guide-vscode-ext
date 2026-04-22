@@ -67,13 +67,14 @@ Recomandate:
 
 | Extensie | ID | De ce |
 | --- | --- | --- |
+| Python | `ms-python.python` | Suport oficial Microsoft pentru editare, debugging, medii, testare și tooling Python |
 | GitLens | `eamodio.gitlens` | Istoric Git, blame și informații utile pe fișiere |
 | GitHub Pull Requests | `GitHub.vscode-pull-request-github` | Lucru cu PR-uri și issues direct în VS Code |
 | Path Intellisense | `christian-kohler.path-intellisense` | Autocomplete pentru căi de fișiere în importuri |
 | Auto Rename Tag | `formulahendry.auto-rename-tag` | Redenumește automat tagurile pereche HTML/JSX |
 | Material Icon Theme | `PKief.material-icon-theme` | Iconițe mai clare pentru fișiere |
 | Thunder Client | `rangav.vscode-thunder-client` | Testare REST API direct în VS Code |
-| Live Share | `MS-vsliveshare.vsliveshare-pack` | Pair programming și debugging partajat |
+| Live Share | `ms-vsliveshare.vsliveshare` | Pair programming și debugging partajat |
 
 De obicei poți sări peste `Rainbow Brackets`: VS Code are deja colorare integrată pentru perechi de paranteze.
 
@@ -221,5 +222,7 @@ Alții îl pot importa cu `Profiles: Import Profile`.
 - VS Code Profiles: <https://code.visualstudio.com/docs/configure/profiles>
 - VS Code Formatting: <https://code.visualstudio.com/docs/editing/codebasics#_formatting>
 - VS Code Code Actions on Save: <https://code.visualstudio.com/docs/editing/refactoring#_code-actions-on-save>
+- Extensia Python: <https://marketplace.visualstudio.com/items?itemName=ms-python.python>
 - Extensia Prettier: <https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode>
 - Extensia ESLint: <https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint>
+- Extensia Live Share: <https://marketplace.visualstudio.com/items?itemName=ms-vsliveshare.vsliveshare>

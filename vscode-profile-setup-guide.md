@@ -67,13 +67,14 @@ Recommended:
 
 | Extension | ID | Why |
 | --- | --- | --- |
+| Python | `ms-python.python` | Official Microsoft support for Python editing, debugging, environments, testing, and language tooling |
 | GitLens | `eamodio.gitlens` | Better Git history, blame, and file insights |
 | GitHub Pull Requests | `GitHub.vscode-pull-request-github` | Work with PRs and issues in VS Code |
 | Path Intellisense | `christian-kohler.path-intellisense` | Autocomplete file paths in imports |
 | Auto Rename Tag | `formulahendry.auto-rename-tag` | Rename matching HTML/JSX tags automatically |
 | Material Icon Theme | `PKief.material-icon-theme` | Clearer file icons |
 | Thunder Client | `rangav.vscode-thunder-client` | Test REST APIs inside VS Code |
-| Live Share | `MS-vsliveshare.vsliveshare-pack` | Pair programming and shared debugging |
+| Live Share | `ms-vsliveshare.vsliveshare` | Pair programming and shared debugging |
 
 Usually skip `Rainbow Brackets`: VS Code already has built-in bracket pair colorization.
 
@@ -221,5 +222,7 @@ Others can import it with `Profiles: Import Profile`.
 - VS Code Profiles: <https://code.visualstudio.com/docs/configure/profiles>
 - VS Code Formatting: <https://code.visualstudio.com/docs/editing/codebasics#_formatting>
 - VS Code Code Actions on Save: <https://code.visualstudio.com/docs/editing/refactoring#_code-actions-on-save>
+- Python extension: <https://marketplace.visualstudio.com/items?itemName=ms-python.python>
 - Prettier extension: <https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode>
 - ESLint extension: <https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint>
+- Live Share extension: <https://marketplace.visualstudio.com/items?itemName=ms-vsliveshare.vsliveshare>

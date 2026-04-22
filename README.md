@@ -24,6 +24,7 @@ Beginner-friendly VS Code profile setup guides plus a ready-to-import `ZentR-Pro
 ## Included Extensions
 
 - GitHub Copilot Chat
+- Python
 - Prettier
 - ESLint
 - GitLens
@@ -42,6 +43,11 @@ Beginner-friendly VS Code profile setup guides plus a ready-to-import `ZentR-Pro
 - Organize imports on save
 - Final newline and trailing whitespace cleanup
 - Per-language formatter settings for JS, TS, React, JSON, HTML, CSS, SCSS, and Markdown
+
+## Marketplace Links
+
+- Python: <https://marketplace.visualstudio.com/items?itemName=ms-python.python>
+- Live Share: <https://marketplace.visualstudio.com/items?itemName=ms-vsliveshare.vsliveshare>
 
 ## Verify
 
